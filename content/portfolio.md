@@ -25,10 +25,10 @@
 
 | Compétence (réf. + intitulé) | La preuve (quoi, quand, sous quelle forme) | Ce que j'ai décidé (un choix, et pourquoi) | Écrit, audio, images, etc. (où la retrouver, ou perdue) | 
 |--|---|---|---|
-| ETUDMOUVGRAV - 1 |  |  |  |
-| Compétence 2  |  |  |  |
-|  Compétence 3 |  |  |  |
-|  Compétence 4 (hors cursus) |  |  |  |
+| ETUDMOUVGRAV - 1 Utiliser des observations de terrain et de télédétection pour diagnostiquer une instabilité | Réalisation d'un logbook montrant l'étude / télédétection d'un éboulement via Scan LiDAR sur Cloud Compare. Monitoring Technics for Slopes Dynamics. Octobre 26 | Choix de présentation du logbook avec détail des méthodologie utilisée. Affichage du nuage de points. Précision de collage des nuages de points.| Fichier pdf sur Moodle ou PC |
+| DYNAURBACAM - 1 Conduire une enquête de terrain urbaine collective, de la problématisation en passant par la méthodologie jusqu'au rapport  |  |  |  |
+|  DURAMODEVIE - 4 Collaborer en collectif sur une durée étendue (deux mois) |  |  |  |
+|  Adaptation à des situations d'urgences en suivant une procédure |  |  |  |
 ---
 
 *Arbre des connaissances, état au 21 octobre 2026 · [gse-sondage.unil.ch/quiz-rentree-fgse/arbre/](https://gse-sondage.unil.ch/quiz-rentree-fgse/arbre/)*
