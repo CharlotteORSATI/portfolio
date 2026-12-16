@@ -26,8 +26,8 @@
 | Compétence (réf. + intitulé) | La preuve (quoi, quand, sous quelle forme) | Ce que j'ai décidé (un choix, et pourquoi) | Écrit, audio, images, etc. (où la retrouver, ou perdue) | 
 |--|---|---|---|
 | ETUDMOUVGRAV - 1 Utiliser des observations de terrain et de télédétection pour diagnostiquer une instabilité | Réalisation d'un logbook montrant l'étude / télédétection d'un éboulement via Scan LiDAR sur Cloud Compare. Monitoring Technics for Slopes Dynamics. Octobre 26 | Choix de présentation du logbook avec détail des méthodologie utilisée. Affichage du nuage de points. Précision de collage des nuages de points.| Fichier pdf sur Moodle ou PC |
-| DYNAURBACAM - 1 Conduire une enquête de terrain urbaine collective, de la problématisation en passant par la méthodologie jusqu'au rapport  |  |  |  |
-|  DURAMODEVIE - 4 Collaborer en collectif sur une durée étendue (deux mois) |  |  |  |
+| DYNAURBACAM - 1 Conduire une enquête de terrain urbaine collective, de la problématisation en passant par la méthodologie jusqu'au rapport  | Réalisation d'un diagnostique territorial du port Edouard Herriot, proposition d'un projet répondant aux problématiques soulevées. Cours ENTPE PIT. 2025 | Choix des enjeux principaux. Thématiques principales. Méthodologie de diagnostique. | Rapport sur PC |
+|  DURAMODEVIE - 4 Collaborer en collectif sur une durée étendue (deux mois) | Réalisation de projets de groupe. Création d'un groupe de travail. Stage DGPR (France). 2026 | Acteurs à inclure, mise en place des réunions,... | Rapport de stage, tuteur de stage. |
 |  Adaptation à des situations d'urgences en suivant une procédure |  |  |  |
 ---
 
