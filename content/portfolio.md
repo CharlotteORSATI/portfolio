@@ -4,7 +4,8 @@
 
 [Lien de l'arbre des connaissances](https://gse-sondage.unil.ch/quiz-rentree-fgse/arbre/) *(filtre sur ton orientation)*
 
-*Ce portfolio est réalisé à partir des compétences acquises lors de mon cursus d'ingénieur à l'ENTPE en France ainsi que lors de mon semestre en étudiante hôte à l'UNIL à la FGSE*
+*Ce portfolio est réalisé à partir des compétences acquises lors de mon cursus d'ingénieur à l'ENTPE en France ainsi que lors de mon semestre en étudiante hôte à l'UNIL à la FGSE.*
+
 ---
 
 ## 1. Cinq compétences que je reconnais avoir travaillées
