@@ -1,6 +1,6 @@
 # À propos
 
-```{image} ./img/photo de profil.JPG
+```content/img/Photo de profil.JPG
 :alt: Photo de profil
 :class: bg-primary mb-1
 :width: 200px
