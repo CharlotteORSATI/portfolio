@@ -15,7 +15,7 @@
 2. HYDROPOLLEAUX - 2 évaluation, qualité eau, processus
 3. CAMPCARTPAL - 1 cartographie, géologique, complexe
 4. DYNAURBACAM - enquête de terrain 
-5. 
+5. DURAMODEVIE - 4 collaborer en collectif sur une durée étendue (2 mois)
 
 ---
 
