@@ -14,7 +14,7 @@
 1. ETUDMOUVGRAV - 1 observation, télédétection, instabilité
 2. HYDROPOLLEAUX - 2 évaluation, qualité eau, processus
 3. CAMPCARTPAL - 1 cartographie, géologique, complexe
-4. DYNAURBACAM - enquête de terrain 
+4. DYNAURBACAM - 1 enquête de terrain 
 5. DURAMODEVIE - 4 collaborer en collectif sur une durée étendue (2 mois)
 
 ---
@@ -25,7 +25,7 @@
 
 | Compétence (réf. + intitulé) | La preuve (quoi, quand, sous quelle forme) | Ce que j'ai décidé (un choix, et pourquoi) | Écrit, audio, images, etc. (où la retrouver, ou perdue) | 
 |--|---|---|---|
-| Compétence 1 |  |  |  |
+| ETUDMOUVGRAV - 1 |  |  |  |
 | Compétence 2  |  |  |  |
 |  Compétence 3 |  |  |  |
 |  Compétence 4 (hors cursus) |  |  |  |
