@@ -7,4 +7,4 @@
 :align: left
 ```
 \
-Je suis étudiant(e) à l'UNIL en tant qu'**étudiante hôte** en à l'**UNIL**, avec un intérêt particulier pour **L'aménagement du territoire et les risques naturels**.
+Je suis étudiante à l'UNIL en tant qu'**étudiante hôte** en à l'**UNIL**, avec un intérêt particulier pour **L'aménagement du territoire et les risques naturels**.
