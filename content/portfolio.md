@@ -28,7 +28,7 @@
 | ETUDMOUVGRAV - 1 Utiliser des observations de terrain et de télédétection pour diagnostiquer une instabilité | Réalisation d'un logbook montrant l'étude / télédétection d'un éboulement via Scan LiDAR sur Cloud Compare. Monitoring Technics for Slopes Dynamics. Octobre 26 | Choix de présentation du logbook avec détail des méthodologie utilisée. Affichage du nuage de points. Précision de collage des nuages de points.| Fichier pdf sur Moodle ou PC |
 | DYNAURBACAM - 1 Conduire une enquête de terrain urbaine collective, de la problématisation en passant par la méthodologie jusqu'au rapport  | Réalisation d'un diagnostique territorial du port Edouard Herriot, proposition d'un projet répondant aux problématiques soulevées. Cours ENTPE PIT. 2025 | Choix des enjeux principaux. Thématiques principales. Méthodologie de diagnostique. | Rapport sur PC |
 |  DURAMODEVIE - 4 Collaborer en collectif sur une durée étendue (deux mois) | Réalisation de projets de groupe. Création d'un groupe de travail. Stage DGPR (France). 2026 | Acteurs à inclure, mise en place des réunions,... | Rapport de stage, tuteur de stage. |
-|  Adaptation à des situations d'urgences en suivant une procédure |  |  |  |
+|  Adaptation à des situations d'urgences en suivant une procédure | Manoeuvre de perfectionnement des acquis et départ en intervention dans le cadre de mon statut de pompier volontaire. | Prise en compte d'une situation, dans le cadre du guide opérationnel, et sous accord du chef d'engin. | Compte rendu d'intervention, certifications, hiérarchie. |
 ---
 
 *Arbre des connaissances, état au 21 octobre 2026 · [gse-sondage.unil.ch/quiz-rentree-fgse/arbre/](https://gse-sondage.unil.ch/quiz-rentree-fgse/arbre/)*
