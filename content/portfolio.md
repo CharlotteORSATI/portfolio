@@ -1,19 +1,20 @@
-# Portfolio de compétences
+# Portfolio de compétences de Charlotte ORSATI 
 
 **Orientation :**
 
 [Lien de l'arbre des connaissances](https://gse-sondage.unil.ch/quiz-rentree-fgse/arbre/) *(filtre sur ton orientation)*
 
+*Ce portfolio est réalisé à partir des compétences acquises lors de mon cursus d'ingénieur à l'ENTPE en France ainsi que lors de mon semestre en étudiante hôte à l'UNIL à la FGSE*
 ---
 
 ## 1. Cinq compétences que je reconnais avoir travaillées
 
 *Celles que tu reconnais, pas celles que tu devrais avoir. La référence suffit, par ex. TELEDE-3, avec trois mots d'intitulé.*
 
-1. 
-2. 
-3. 
-4. 
+1. ETUDMOUVGRAV - 1 observation, télédétection, instabilité
+2. HYDROPOLLEAUX - 2 évaluation, qualité eau, processus
+3. CAMPCARTPAL - 1 cartographie, géologique, complexe
+4. DYNAURBACAM - enquête de terrain 
 5. 
 
 ---
