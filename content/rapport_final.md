@@ -6,3 +6,12 @@
 Quelle est la couverture bâtimentaire d'une zone sous contrainte (risques naturels, espaces protégés) par rapport à la règlementation d'urbanisme ? Quel est le devenir des bâtiments dans ces différentes zones en cas d'événement naturel ?
 
 ## Contexte et intérêt 
+Dans les vallées alpines, les terrains constructibles sont rares de part la topographie. Aussi, les pressions de logements et tourismes sont fortement contraintes lorsqu'elles sont topographiquement possible par les enjeux de protections de la nature et la sécurité vis à vis des risques naturels. 
+Produire une classification des zones bâties mais exposées à des risques ou bien sur des zones d'enjeux de protection pourrait ainsi permettre d'anticiper les constructions futures dans le cadre de la délocalisation de certains logements en cas d'événement ou d'évolution des lois de protection et de rénovation. Ce travail est ainsi un travail d'anticipation de l'aménagement du territoire pour déterminer les zones qui pourraient potentiellement accueillir bien plus de logement qu'actuellement de part les contraintes environnementales.  
+
+## Hypothèses 
+1) La probabilité qu'un terrain soit constructible augmente quand la pente diminue
+2) Elle est quasi nulle dans les zones protégées et à risques
+3) Elle augmente près des routes et des zones déjà urbanisées
+4) Il existe des zones construites dans des zones protégées et/ou à risque
+
