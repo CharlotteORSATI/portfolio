@@ -19,11 +19,21 @@ Produire une classification des zones bâties mais exposées à des risques ou b
 
 ## Méthodologie 
 ### Géodonnées 
-**Éléments de terrain**
-- Limites administratives -
+- **Éléments de terrain**
+    - Limites administratives
+    - Routes
+    - Bâtiments
 
-**Risques Naturels**
+- **Risques Naturels**
+    - PPRN
+    - PPRN
+    - Zonage règlementaire Minier Savoie ~ PPRM ~  DDT de la Savoie ~ Juin 2026 ~![https://www.data.gouv.fr/datasets/pprm-zonage-reglementaire-ppr-minier-de-savoie-1] 
+    - PPRI
+    - PPRT 
 
-**Zones protégées**
+- **Zones protégées**
+    - Parcs Naturels
+    - Réserves Naturelles nationales
+    - 
 
 ### Chaîne de pré-traitement 
