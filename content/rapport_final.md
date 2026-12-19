@@ -20,6 +20,7 @@ Produire une classification des zones bâties mais exposées à des risques ou b
 ## Méthodologie 
 ### Géodonnées 
 - **Éléments de terrain**
+| Donnée |
     - Limites administratives
     - Routes
     - Bâtiments
