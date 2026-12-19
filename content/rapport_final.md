@@ -52,4 +52,11 @@ Produire une classification des zones bâties mais exposées à des risques ou b
 ### II.B Chaîne de pré-traitement 
 
 ## III. Résultats
-### III.A Classification
+
+### III.A Régression spatialisée
+
+### III.B Incertitudes 
+
+## IV. Données et métadonnées 
+Le projet est consultable via le lien suivant [Projet empaqueté]()
+
