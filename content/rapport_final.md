@@ -20,10 +20,11 @@ Produire une classification des zones bâties mais exposées à des risques ou b
 ## Méthodologie 
 ### Géodonnées 
 - **Éléments de terrain**
-| Donnée |
-    - Limites administratives
-    - Routes
-    - Bâtiments
+| Donnée | Nom de la couche | Fournisseur | Type | Lien | Date | Système de coordonnées | Echelle | rôle |
+|--|---|---|---|---|---|---|---|---|
+| Limites administratives | ADMIN | Fournisseur | Type | Lien | Date | Système de coordonnées | Echelle | rôle |
+| Routes | ROUTES | Fournisseur | Type | Lien | Date | Système de coordonnées | Echelle | rôle |
+| Bâtiments | BATI | Fournisseur | Type | Lien | Date | Système de coordonnées | Echelle | rôle |
 
 - **Risques Naturels**
     - PPRN
