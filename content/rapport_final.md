@@ -20,6 +20,7 @@ Produire une classification des zones bâties mais exposées à des risques ou b
 ## Méthodologie 
 ### Géodonnées 
 - **Éléments de terrain**
+
 | Donnée | Nom de la couche | Fournisseur | Type | Lien | Date | Système de coordonnées | Echelle | rôle |
 |--|---|---|---|---|---|---|---|---|
 | Limites administratives | ADMIN | IGN | Vecteur (Polygones) | [Lien](https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_ADMIN-EXPRESS) | Date | RGF93/Lambert-93 (EPSG:2154) | Métropolitaine | rôle |
@@ -27,11 +28,16 @@ Produire une classification des zones bâties mais exposées à des risques ou b
 | Bâtiments | BATI | IGN | Type | Lien | Date | Système de coordonnées | Echelle | rôle |
 
 - **Risques Naturels**
-    - PPRN
-    - PPRN
-    - Zonage règlementaire Minier Savoie ~ PPRM ~  DDT de la Savoie ~ Juin 2026 ~![https://www.data.gouv.fr/datasets/pprm-zonage-reglementaire-ppr-minier-de-savoie-1] 
-    - PPRI
-    - PPRT 
+  
+| Donnée | Nom de la couche | Fournisseur | Type | Lien | Date | Système de coordonnées | Echelle | rôle |
+|--|---|---|---|---|---|---|---|---|
+| PPR Minier de Savoie | PPRMi | DDT de la Savoie | Vecteur (Polygones) | [Lien](https://www.data.gouv.fr/datasets/pprm-zonage-reglementaire-ppr-minier-de-savoie-1) | Juin 2026 | RGF93/Lambert-93 (EPSG:2154) | Métropolitaine | rôle |
+| PPR Inondation de Savoie | PPRI | DDT de la Savoie | Vecteur (Polygones) | [Lien](https://www.data.gouv.fr/datasets/ppri-zonage-reglementaire-ppr-inondation-de-savoie-1) | Juin 2026 | RGF93/Lambert-93 (EPSG:2154) | Départementale | rôle |
+| PPRN Montagne de Savoie | PPRMo | DDT de la Savoie | Vecteur (Polygones) | [Lien](https://www.data.gouv.fr/datasets/pprn-zonage-reglementaire-ppr-montagne-de-savoie-2) | Juin 2026 | RGF93/Lambert-93 (EPSG:2154) | Départementale | rôle |
+| PPR Minier de Savoie | PPRM | DDT de la Savoie | Vecteur (Polygones) | [Lien](https://www.data.gouv.fr/datasets/pprm-zonage-reglementaire-ppr-minier-de-savoie-1) | Juin 2026 | RGF93/Lambert-93 (EPSG:2154) | Métropolitaine | rôle |
+| PPR Minier de Savoie | PPRM | DDT de la Savoie | Vecteur (Polygones) | [Lien]
+
+*-> Il manque certaines données notamment sur les risques technologiques et d'autres risques naturels qui ne sont pas disponibles mais devraient être rajoutées si utilisation réelle de ce travail.*
 
 - **Zones protégées**
     - Parcs Naturels
