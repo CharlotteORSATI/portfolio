@@ -22,9 +22,9 @@ Produire une classification des zones bâties mais exposées à des risques ou b
 - **Éléments de terrain**
 | Donnée | Nom de la couche | Fournisseur | Type | Lien | Date | Système de coordonnées | Echelle | rôle |
 |--|---|---|---|---|---|---|---|---|
-| Limites administratives | ADMIN | Fournisseur | Type | Lien | Date | Système de coordonnées | Echelle | rôle |
-| Routes | ROUTES | Fournisseur | Type | Lien | Date | Système de coordonnées | Echelle | rôle |
-| Bâtiments | BATI | Fournisseur | Type | Lien | Date | Système de coordonnées | Echelle | rôle |
+| Limites administratives | ADMIN | IGN | Vecteur (Polygones) | [Lien](https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_ADMIN-EXPRESS) | Date | RGF93/Lambert-93 (EPSG:2154) | Métropolitaine | rôle |
+| Routes | ROUTES | Fournisseur | IGN | Vecteur (Lignes) | Lien | Date | Système de coordonnées | Echelle | rôle |
+| Bâtiments | BATI | Fournisseur | IGN | Type | Lien | Date | Système de coordonnées | Echelle | rôle |
 
 - **Risques Naturels**
     - PPRN
