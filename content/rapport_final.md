@@ -26,7 +26,7 @@ Produire une classification des zones bâties mais exposées à des risques ou b
 | Limites administratives | ADMIN | IGN | Vecteur (Polygones) | [Lien](https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_ADMIN-EXPRESS#telechargement) | Décembre 2026 | RGF93/Lambert-93 (EPSG:2154) | Métropolitaine | rôle |
 | Routes | ROUTES | IGN | Vecteur (Lignes) | [Lien](https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_BD-TOPO) | Décembre 2026 | RGF93/Lambert-93 (EPSG:2154) | Métropolitaine | rôle |
 | Bâtiments | BATI | IGN | Vecteur (Polygones) | [Lien](https://www.data.gouv.fr/datasets/bd-topo-r) | Novembre 2026 | RGF93/Lambert-93 (EPSG:2154) | Métropolitaine | rôle |
-| Zonage urbanisme | PLU | DDT de la Savoie | Vecteur (Polygones) | [Lien](https://www.data.gouv.fr/datasets/plu-zonages-savoie) | Novembre 2022 | RGF93/Lambert-93 (EPSG:2154) | Métropolitaine | rôle |
+| Zonage urbanisme | PLU | DDT de la Savoie | Vecteur (Polygones) | [Lien](https://www.data.gouv.fr/datasets/plu-zonages-savoie) | Novembre 2022 | RGF93/Lambert-93 (EPSG:2154) | Départementale | rôle |
 
 - **Risques Naturels**
   
