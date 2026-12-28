@@ -49,6 +49,8 @@ Produire une classification des zones bâties mais exposées à des risques ou b
 
 ### II.B Chaîne de pré-traitement 
 
+Nous considérons dans le PLU, les zones A, AN, Ah , Nh et Nd comme non constructibles. Le périmètre étudié est double, une zone de montagne (Saint Jean de Maurienne), et une zone de vallée. 
+
 ## III. Résultats
 
 ### III.A Régression spatialisée
