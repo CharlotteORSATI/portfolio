@@ -42,7 +42,7 @@ Produire une classification des zones bâties mais exposées à des risques ou b
 
  | Donnée | Nom de la couche | Fournisseur | Type | Lien | Date | Système de coordonnées | Echelle | rôle |
 |--|---|---|---|---|---|---|---|---|
-| Coeur de Parcs Nationaux | PN | Parcs naturels des forêts | Vecteur (Polygones) | [Lien](https://www.data.gouv.fr/datasets/pprm-zonage-reglementaire-ppr-minier-de-savoie-1) | Octobre 2026 | RGF93/Lambert-93 (EPSG:2154) | Métropolitaine | rôle |
+| Coeur de Parcs Nationaux | PN | Parcs naturels des forêts | Vecteur (Polygones) |[Lien](https://www.data.gouv.fr/datasets/contours-des-11-parcs-nationaux-de-france?resource_id=87b31eb7-b4e5-444c-b635-d071b319d14d)| Octobre 2026 | RGF93/Lambert-93 (EPSG:2154) | Métropolitaine | rôle |
 | Réserves Naturelles | RN | DDT de la Savoie | Vecteur (Polygones) | [Lien](https://www.data.gouv.fr/datasets/servitude-ac3-s-relative-aux-reserves-naturelles-et-perimetres-de-protection-savoie-1) | mars 2019 | RGF93/Lambert-93 (EPSG:2154) | Départementale | rôle |
 | Zones Humides | ZH | DDT de la Savoie | Vecteur (Polygones) | [Lien](https://www.data.gouv.fr/datasets/zones-humides-version-v3-savoie) | mai 2020 | RGF93/Lambert-93 (EPSG:2154) | Départementale | rôle |
 | Espaces Boisés Classés | EBC | DDT de la Savoie | Vecteur (Polygones) | [Lien](https://www.data.gouv.fr/datasets/espace-boise-classe-de-savoie-1)| Janvier 2017 | RGF93/Lambert-93 (EPSG:2154) | Départementale | rôle |
