@@ -23,9 +23,9 @@ Produire une classification des zones bâties mais exposées à des risques ou b
 
 | Donnée | Nom de la couche | Fournisseur | Type | Lien | Date | Système de coordonnées | Echelle | rôle |
 |--|---|---|---|---|---|---|---|---|
-| Limites administratives | ADMIN | IGN | Vecteur (Polygones) | [Lien](https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_ADMIN-EXPRESS#telechargement) | Décembre 2026 | RGF93/Lambert-93 (EPSG:2154) | Métropolitaine | rôle |
-| Routes | ROUTES | IGN | Vecteur (Lignes) | [Lien](https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_BD-TOPO) | Décembre 2026 | RGF93/Lambert-93 (EPSG:2154) | Métropolitaine | rôle |
-| Bâtiments | BATI | IGN | Vecteur (Polygones) | [Lien](https://www.data.gouv.fr/datasets/bd-topo-r) | Novembre 2026 | RGF93/Lambert-93 (EPSG:2154) | Métropolitaine | rôle |
+| Limites départementales | DEPS | IGN | Vecteur (Polygones) | [Lien](https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_BD-TOPO#error=login_required&state=dd74e802-edef-47b4-b423-e3d3d15298dc&iss=https://sso.geopf.fr/realms/geoplateforme)| Septembre 2026 | RGF93/Lambert-93 (EPSG:2154) | Métropolitaine | rôle |
+| Routes | ROUTES | IGN | Vecteur (Polygones) | [Lien](https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_BD-TOPO#error=login_required&state=dd74e802-edef-47b4-b423-e3d3d15298dc&iss=https://sso.geopf.fr/realms/geoplateforme)| Septembre 2026 | RGF93/Lambert-93 (EPSG:2154) | Métropolitaine | rôle |
+| Bâtiments | BATI | IGN | Vecteur (Polygones) | [Lien](https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_BD-TOPO#error=login_required&state=dd74e802-edef-47b4-b423-e3d3d15298dc&iss=https://sso.geopf.fr/realms/geoplateforme)| Septembre 2026 | RGF93/Lambert-93 (EPSG:2154) | Métropolitaine | rôle |
 | Zonage urbanisme | PLU | DDT de la Savoie | Vecteur (Polygones) | [Lien](https://www.data.gouv.fr/datasets/plu-zonages-savoie) | Novembre 2022 | RGF93/Lambert-93 (EPSG:2154) | Départementale | rôle |
 
 - **Risques Naturels**
