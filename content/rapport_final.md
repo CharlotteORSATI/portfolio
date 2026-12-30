@@ -21,19 +21,21 @@ Produire une classification des zones bâties mais exposées à des risques ou b
 ### II.A Géodonnées 
 - **Éléments de terrain**
 
-| Donnée | Nom de la couche | Fournisseur | Type | Lien | Date | Système de coordonnées | Echelle | rôle |
-|--|---|---|---|---|---|---|---|---|
+| Donnée | Nom de la couche | Fournisseur | Type | Lien | Date | Système de coordonnées | Echelle | Précision | rôle |
+|--|---|---|---|---|---|---|---|---|---|
 | Limites communales | COMMUNE | IGN | Vecteur (Polygones) | [Lien](https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_BD-TOPO#error=login_required&state=dd74e802-edef-47b4-b423-e3d3d15298dc&iss=https://sso.geopf.fr/realms/geoplateforme)| Septembre 2026 | RGF93/Lambert-93 (EPSG:2154) | Départementale | rôle |
 | Routes | TRONCON_DE_ROUTE | IGN | Vecteur (Polygones) | [Lien](https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_BD-TOPO#error=login_required&state=dd74e802-edef-47b4-b423-e3d3d15298dc&iss=https://sso.geopf.fr/realms/geoplateforme)| Septembre 2026 | RGF93/Lambert-93 (EPSG:2154) | Départementale | rôle |
 | Chemin de fer | TRONCON_DE_VOIE_FERREE | IGN | Vecteur (Polygones) | [Lien](https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_BD-TOPO#error=login_required&state=dd74e802-edef-47b4-b423-e3d3d15298dc&iss=https://sso.geopf.fr/realms/geoplateforme)| Septembre 2026 | RGF93/Lambert-93 (EPSG:2154) | Départementale | rôle |
 | Bâtiments | BATIMENT | IGN | Vecteur (Polygones) | [Lien](https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_BD-TOPO#error=login_required&state=dd74e802-edef-47b4-b423-e3d3d15298dc&iss=https://sso.geopf.fr/realms/geoplateforme)| Septembre 2026 | RGF93/Lambert-93 (EPSG:2154) | Départementale | rôle |
+| Topographie | BD ALTI | IGN | Raster | Lien | Décembre 2026 | RGF93/Lambert-93 (EPSG:2154) | Echelle | Précision | rôle |
 | Zonage urbanisme | PLU | DDT de la Savoie | Vecteur (Polygones) | [Lien](https://www.data.gouv.fr/datasets/plu-zonages-savoie) | Novembre 2022 | RGF93/Lambert-93 (EPSG:2154) | Départementale | rôle |
+
 
 
 - **Risques Naturels**
   
-| Donnée | Nom de la couche | Fournisseur | Type | Lien | Date | Système de coordonnées | Echelle | rôle |
-|--|---|---|---|---|---|---|---|---|
+| Donnée | Nom de la couche | Fournisseur | Type | Lien | Date | Système de coordonnées | Echelle | Précision | rôle |
+|--|---|---|---|---|---|---|---|---|---|
 | PPR Minier de Savoie | PPRMi | DDT de la Savoie | Vecteur (Polygones) | [Lien](https://www.data.gouv.fr/datasets/pprm-zonage-reglementaire-ppr-minier-de-savoie-1) | Juin 2026 | RGF93/Lambert-93 (EPSG:2154) | Départemental | rôle |
 | PPR Inondation de Savoie | PPRI | DDT de la Savoie | Vecteur (Polygones) | [Lien](https://www.data.gouv.fr/datasets/ppri-zonage-reglementaire-ppr-inondation-de-savoie-1) | Juin 2026 | RGF93/Lambert-93 (EPSG:2154) | Départementale | rôle |
 | PPRN Montagne de Savoie | PPRMo | DDT de la Savoie | Vecteur (Polygones) | [Lien](https://www.data.gouv.fr/datasets/pprn-zonage-reglementaire-ppr-montagne-de-savoie-2) | Juin 2026 | RGF93/Lambert-93 (EPSG:2154) | Départementale | rôle |
@@ -42,8 +44,8 @@ Produire une classification des zones bâties mais exposées à des risques ou b
 
 - **Zones protégées**
 
- | Donnée | Nom de la couche | Fournisseur | Type | Lien | Date | Système de coordonnées | Echelle | rôle |
-|--|---|---|---|---|---|---|---|---|
+| Donnée | Nom de la couche | Fournisseur | Type | Lien | Date | Système de coordonnées | Echelle | Précision | rôle |
+|--|---|---|---|---|---|---|---|---|---|
 | Réserves Naturelles | RN | DDT de la Savoie | Vecteur (Polygones) | [Lien](https://www.data.gouv.fr/datasets/servitude-ac3-s-relative-aux-reserves-naturelles-et-perimetres-de-protection-savoie-1) | mars 2019 | RGF93/Lambert-93 (EPSG:2154) | Départementale | rôle |
 | Zones Humides | ZH | DDT de la Savoie | Vecteur (Polygones) | [Lien](https://www.data.gouv.fr/datasets/zones-humides-version-v3-savoie) | mai 2020 | RGF93/Lambert-93 (EPSG:2154) | Départementale | rôle |
 | Espaces Boisés Classés | EBC | DDT de la Savoie | Vecteur (Polygones) | [Lien](https://www.data.gouv.fr/datasets/espace-boise-classe-de-savoie-1)| Janvier 2017 | RGF93/Lambert-93 (EPSG:2154) | Départementale | rôle |
