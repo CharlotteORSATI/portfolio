@@ -23,12 +23,12 @@ Produire une classification des zones bâties mais exposées à des risques ou b
 
 | Donnée | Nom de la couche | Fournisseur | Type | Lien | Date | Système de coordonnées | Echelle | Précision | rôle |
 |--|---|---|---|---|---|---|---|---|---|
-| Limites communales | COMMUNE | IGN | Vecteur (Polygones) | [Lien](https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_BD-TOPO#error=login_required&state=dd74e802-edef-47b4-b423-e3d3d15298dc&iss=https://sso.geopf.fr/realms/geoplateforme)| Septembre 2026 | RGF93/Lambert-93 (EPSG:2154) | Départementale | rôle |
-| Routes | TRONCON_DE_ROUTE | IGN | Vecteur (Polygones) | [Lien](https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_BD-TOPO#error=login_required&state=dd74e802-edef-47b4-b423-e3d3d15298dc&iss=https://sso.geopf.fr/realms/geoplateforme)| Septembre 2026 | RGF93/Lambert-93 (EPSG:2154) | Départementale | rôle |
-| Chemin de fer | TRONCON_DE_VOIE_FERREE | IGN | Vecteur (Polygones) | [Lien](https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_BD-TOPO#error=login_required&state=dd74e802-edef-47b4-b423-e3d3d15298dc&iss=https://sso.geopf.fr/realms/geoplateforme)| Septembre 2026 | RGF93/Lambert-93 (EPSG:2154) | Départementale | rôle |
-| Bâtiments | BATIMENT | IGN | Vecteur (Polygones) | [Lien](https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_BD-TOPO#error=login_required&state=dd74e802-edef-47b4-b423-e3d3d15298dc&iss=https://sso.geopf.fr/realms/geoplateforme)| Septembre 2026 | RGF93/Lambert-93 (EPSG:2154) | Départementale | rôle |
-| Topographie | BD ALTI | IGN | Raster | Lien | Décembre 2026 | RGF93/Lambert-93 (EPSG:2154) | Echelle | Précision | rôle |
-| Zonage urbanisme | PLU | DDT de la Savoie | Vecteur (Polygones) | [Lien](https://www.data.gouv.fr/datasets/plu-zonages-savoie) | Novembre 2022 | RGF93/Lambert-93 (EPSG:2154) | Départementale | rôle |
+| Limites communales | COMMUNE | IGN | Vecteur (Polygones) | [Lien](https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_BD-TOPO#error=login_required&state=dd74e802-edef-47b4-b423-e3d3d15298dc&iss=https://sso.geopf.fr/realms/geoplateforme)| Septembre 2026 | RGF93/Lambert-93 (EPSG:2154) | Départementale | ≈ 2 m | Variable explicative |
+| Routes | TRONCON_DE_ROUTE | IGN | Vecteur (Polygones) | [Lien](https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_BD-TOPO#error=login_required&state=dd74e802-edef-47b4-b423-e3d3d15298dc&iss=https://sso.geopf.fr/realms/geoplateforme)| Septembre 2026 | RGF93/Lambert-93 (EPSG:2154) | Départementale | ≈ 2 m |Variable explicative |
+| Chemin de fer | TRONCON_DE_VOIE_FERREE | IGN | Vecteur (Polygones) | [Lien](https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_BD-TOPO#error=login_required&state=dd74e802-edef-47b4-b423-e3d3d15298dc&iss=https://sso.geopf.fr/realms/geoplateforme)| Septembre 2026 | RGF93/Lambert-93 (EPSG:2154) | Départementale | ≈ 2 m | Variable explicative |
+| Bâtiments | BATIMENT | IGN | Vecteur (Polygones) | [Lien](https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_BD-TOPO#error=login_required&state=dd74e802-edef-47b4-b423-e3d3d15298dc&iss=https://sso.geopf.fr/realms/geoplateforme)| Septembre 2026 | RGF93/Lambert-93 (EPSG:2154) | Départementale | ≈ 2 m | Variable explicative |
+| Topographie | BD ALTI | IGN | Raster | Lien | Décembre 2026 | RGF93/Lambert-93 (EPSG:2154) | Carré de 5 km couvrant le département. Pour limiter la lourdeur du traitement sous QGIS, sélection des Raster utiles en amont manuellement (Mon ordinateur est ancien)  | ≈ 2 m | Variable explicative |
+| Zonage urbanisme | PLU | DDT de la Savoie | Vecteur (Polygones) | [Lien](https://www.data.gouv.fr/datasets/plu-zonages-savoie) | Novembre 2022 | RGF93/Lambert-93 (EPSG:2154) | Départementale | ≈ 2 m | Variable à expliquer |
 
 
 
@@ -36,9 +36,9 @@ Produire une classification des zones bâties mais exposées à des risques ou b
   
 | Donnée | Nom de la couche | Fournisseur | Type | Lien | Date | Système de coordonnées | Echelle | Précision | rôle |
 |--|---|---|---|---|---|---|---|---|---|
-| PPR Minier de Savoie | PPRMi | DDT de la Savoie | Vecteur (Polygones) | [Lien](https://www.data.gouv.fr/datasets/pprm-zonage-reglementaire-ppr-minier-de-savoie-1) | Juin 2026 | RGF93/Lambert-93 (EPSG:2154) | Départemental | rôle |
-| PPR Inondation de Savoie | PPRI | DDT de la Savoie | Vecteur (Polygones) | [Lien](https://www.data.gouv.fr/datasets/ppri-zonage-reglementaire-ppr-inondation-de-savoie-1) | Juin 2026 | RGF93/Lambert-93 (EPSG:2154) | Départementale | rôle |
-| PPRN Montagne de Savoie | PPRMo | DDT de la Savoie | Vecteur (Polygones) | [Lien](https://www.data.gouv.fr/datasets/pprn-zonage-reglementaire-ppr-montagne-de-savoie-2) | Juin 2026 | RGF93/Lambert-93 (EPSG:2154) | Départementale | rôle |
+| PPR Minier de Savoie | PPRMi | DDT de la Savoie | Vecteur (Polygones) | [Lien](https://www.data.gouv.fr/datasets/pprm-zonage-reglementaire-ppr-minier-de-savoie-1) | Juin 2026 | RGF93/Lambert-93 (EPSG:2154) | Départementale | ≈ 2 m | Variable explicative |
+| PPR Inondation de Savoie | PPRI | DDT de la Savoie | Vecteur (Polygones) | [Lien](https://www.data.gouv.fr/datasets/ppri-zonage-reglementaire-ppr-inondation-de-savoie-1) | Juin 2026 | RGF93/Lambert-93 (EPSG:2154) | Départementale | ≈ 2 m | Variable explicative |
+| PPRN Montagne de Savoie | PPRMo | DDT de la Savoie | Vecteur (Polygones) | [Lien](https://www.data.gouv.fr/datasets/pprn-zonage-reglementaire-ppr-montagne-de-savoie-2) | Juin 2026 | RGF93/Lambert-93 (EPSG:2154) | Départementale | ≈ 2 m | Variable explicative |
 
 *-> Il manque certaines données notamment sur les risques technologiques et d'autres risques naturels qui ne sont pas disponibles mais devraient être rajoutées si utilisation réelle de ce travail.*
 
@@ -46,13 +46,18 @@ Produire une classification des zones bâties mais exposées à des risques ou b
 
 | Donnée | Nom de la couche | Fournisseur | Type | Lien | Date | Système de coordonnées | Echelle | Précision | rôle |
 |--|---|---|---|---|---|---|---|---|---|
-| Réserves Naturelles | RN | DDT de la Savoie | Vecteur (Polygones) | [Lien](https://www.data.gouv.fr/datasets/servitude-ac3-s-relative-aux-reserves-naturelles-et-perimetres-de-protection-savoie-1) | mars 2019 | RGF93/Lambert-93 (EPSG:2154) | Départementale | rôle |
-| Zones Humides | ZH | DDT de la Savoie | Vecteur (Polygones) | [Lien](https://www.data.gouv.fr/datasets/zones-humides-version-v3-savoie) | mai 2020 | RGF93/Lambert-93 (EPSG:2154) | Départementale | rôle |
-| Espaces Boisés Classés | EBC | DDT de la Savoie | Vecteur (Polygones) | [Lien](https://www.data.gouv.fr/datasets/espace-boise-classe-de-savoie-1)| Janvier 2017 | RGF93/Lambert-93 (EPSG:2154) | Départementale | rôle |
+| Réserves Naturelles | RN | DDT de la Savoie | Vecteur (Polygones) | [Lien](https://www.data.gouv.fr/datasets/servitude-ac3-s-relative-aux-reserves-naturelles-et-perimetres-de-protection-savoie-1) | mars 2019 | RGF93/Lambert-93 (EPSG:2154) | Départementale | ≈ 2 m | Variable explicative |
+| Zones Humides | ZH | DDT de la Savoie | Vecteur (Polygones) | [Lien](https://www.data.gouv.fr/datasets/zones-humides-version-v3-savoie) | mai 2020 | RGF93/Lambert-93 (EPSG:2154) | Départementale | ≈ 2 m | Variable explicative |
+| Espaces Boisés Classés | EBC | DDT de la Savoie | Vecteur (Polygones) | [Lien](https://www.data.gouv.fr/datasets/espace-boise-classe-de-savoie-1)| Janvier 2017 | RGF93/Lambert-93 (EPSG:2154) | Départementale | ≈ 2 m | Variable explicative |
 
 ### II.B Chaîne de pré-traitement 
+Le périmètre d'étude est la commune de Saint Jean de Maurienne en Savoie. C'est une commune avec une topographie variable et présentant au moins deux contraintes de Risques Naturels/Zone protégée.
 
-Nous considérons dans le PLU, les zones A, AN, Ah , Nh et Nd comme non constructibles. Le périmètre étudié est double, une zone de montagne (Saint Jean de Maurienne), et une zone de vallée. 
+- Nous considérons dans le PLU, les zones A, AN, Ah , Nh et Nd comme non constructibles.
+- Les zones protégées sont inconstructibles par définition.
+- Les Zones de risques naturels sont évaluée selon leur définition avec l'attribut TYPEREG donné, comme inconstructible, avec prescription ou constructible. Les distinctions sont ainsi prises en compte dans le modeleur pour dissocier ses différentes variables en deux couches des risques.
+- 
+
 
 ## III. Résultats
 
